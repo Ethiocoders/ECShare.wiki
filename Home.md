@@ -4,6 +4,7 @@
 *  Provide DHCP
 *  get Connected Devides information and bandwidth usage
 *  Provide encrypted connection
+
 **2.peer-to-peer Data Sharing**
 *  establish connection with prefered port
 *  provide GUI for folders and files to be shared
